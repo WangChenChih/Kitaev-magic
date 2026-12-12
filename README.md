@@ -4,7 +4,7 @@
 
 This repository contains the manuscript and research materials for a study of **magic (non-stabilizerness) in the Kitaev model**.
 
-Magic is a quantum resource that captures non-stabilizerness and complements entanglement as a characterization of quantum states. The Kitaev model provides a useful setting for investigating this resource because its ground state proved highly orgnized and the density matrix directly reflects the aguge-matter separation, thereby implies the magic structure.
+Magic is a quantum resource that captures non-stabilizerness and complements entanglement as a characterization of quantum states. The Kitaev model provides a useful setting for investigating this resource because its ground state proved highly orgnized and the density matrix directly reflects the gauge-matter separation, thereby implies the magic structure.
 
 The work explores quantum magic in the Kitaev model and its relation to the gauge theory perspective of quantum spin liquids. We find an explicit mathematical form for computing the stabilizer Rényi entropy using the Majorana fermionic picture. Please refer to the note for the detailed formulation, methods, and results.
 
